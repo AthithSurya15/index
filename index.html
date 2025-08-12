@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>sample</title>
+    </head>
+    <body>
+        <h1 id="heading">Hello world</h1>
+        <button id="text">change</button>
+        <button id="add">Add element</button>
+        <div id="continer"></div>
+
+        <script>
+
+//Access DOM element
+            const heading = document.getElementById('heading');
+            const heading = document.getElementById('text');
+            const heading = document.getElementById('add');
+            const heading = document.getElementById('continer');
+//button click on text
+            changeBtn.addEventListener('click',function()){
+                heading.textContent = "Good Afternoon";
+                heading.style.color = "pink";
+            };
+//add new element on button click
+            addBtn.addEventListener('click', function){
+                const newPara = document.createElementNS('p');
+                newPara.textContent = "Good Evening byee!!!!";
+                container.appChild(newPara);
+            };
+
+            
+        </script>
+
+    </body>
+
+</html>
